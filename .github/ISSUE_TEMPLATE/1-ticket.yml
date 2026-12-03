@@ -5,7 +5,7 @@ body:
     id: summary
     attributes:
       label: Summary
-      description: What and why, in a paragraph. Link the source (bug report, decision, PR comment) and anything this depends on (issues, decisions, rule numbers).
+      description: What and why, in a paragraph. Link the source (a bug report, a PR comment) and the issues this depends on.
     validations:
       required: true
   - type: textarea

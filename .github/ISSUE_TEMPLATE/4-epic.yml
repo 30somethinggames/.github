@@ -6,7 +6,7 @@ body:
     id: goal
     attributes:
       label: Goal
-      description: The one outcome this epic is for, and why. Link the feature spec or area doc if there is one.
+      description: The one outcome this epic is for, and why. Link the area's design doc if there is one.
     validations:
       required: true
   - type: textarea
