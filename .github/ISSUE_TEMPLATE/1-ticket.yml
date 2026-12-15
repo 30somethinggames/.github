@@ -1,30 +1,27 @@
 name: Ticket
-description: A piece of work (feature, chore, docs, refactor). Type, priority, milestone and epic are set in triage.
+description: A change to make, such as a feature, a chore, docs or a refactor.
 body:
   - type: textarea
     id: summary
     attributes:
       label: Summary
-      description: What and why, in a paragraph. Link the source (a bug report, a PR comment) and the issues this depends on.
+      description: What and why, in a paragraph. Link the source, such as a bug report or a PR comment.
     validations:
       required: true
   - type: textarea
     id: change
     attributes:
       label: Change
-      description: What is different when this is done. Concrete enough that a diff can be checked against it.
+      description: What is different when this is done, concrete enough that a diff can be checked against it. Name any test that must exist.
     validations:
       required: true
   - type: textarea
     id: acceptance
     attributes:
       label: Acceptance Criteria
-      description: "What is true when this is done, as Given / When / Then: one per behaviour, each observable by someone who did not write it. Checks that must pass and tests that must exist go here too, as their own bullets."
+      description: "What is true when this is done, as Given / When / Then: one bullet per behaviour, on one line, each observable by someone who did not write it."
       placeholder: |
-        - Given a signed-in player with no saved games
-          When they open the library
-          Then they see the empty state, not an error
-        - The repo's checks pass
+        - Given a signed-in player with no saved games, when they open the library, then they see the empty state, not an error.
     validations:
       required: true
   - type: textarea

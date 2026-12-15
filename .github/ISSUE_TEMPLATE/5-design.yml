@@ -1,0 +1,30 @@
+name: Design
+description: Design work, such as an icon, colours, a screen or an asset.
+type: Design
+body:
+  - type: textarea
+    id: brief
+    attributes:
+      label: Brief
+      description: What it's for and where it's used.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: The platforms, the sizes, and what the design system already settles.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: What the owner sees and approves, one bullet each.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: Related design this deliberately leaves alone, and why.

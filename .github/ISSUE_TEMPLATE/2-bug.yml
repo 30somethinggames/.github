@@ -37,12 +37,16 @@ body:
     id: acceptance
     attributes:
       label: Acceptance Criteria
-      description: "The fixed behaviour as Given / When / Then, and the test that would have caught it (it fails before the fix and passes after)."
+      description: "The fixed behaviour as Given / When / Then: one bullet per behaviour, on one line."
       placeholder: |
-        - Given …
-          When …
-          Then …
-        - A test that fails without the fix
+        - Given …, when …, then ….
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Test that would have caught it
+      description: What the test checks, so that it fails before the fix and passes after.
     validations:
       required: true
   - type: textarea
